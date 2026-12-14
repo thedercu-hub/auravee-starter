@@ -3,11 +3,20 @@
 ชุดเริ่มต้นสำหรับสร้างเว็บแบรนด์สกินแคร์ 5 หน้า (Home, Shop, หน้าสินค้า, About, Contact) ด้วย Claude Code
 AURAVÉE เป็นแบรนด์สมมติ ชื่อ สินค้า ราคา และรูปทั้งหมดเป็นข้อมูลตัวอย่างที่สร้างขึ้นสำหรับเวิร์กช็อป
 
-## เริ่มต้น
+## เตรียมก่อนเรียน
+- ติดตั้งแอป Claude Desktop และล็อกอินด้วยแพ็กเกจ Pro ขึ้นไป (แท็บ Code ต้องใช้แพ็กเกจแบบเสียเงิน)
+- ติดตั้ง Git (Windows: Git for Windows / Mac: พิมพ์ `git --version` ใน Terminal แล้วกดติดตั้งตามที่ขึ้น)
+- สมัครบัญชี GitHub
+
+## เริ่มต้น (Claude Desktop)
 1. กด **Use this template** → **Create a new repository** (ติ๊ก **Include all branches**)
-2. Clone repo ของคุณ แล้วเปิดโฟลเดอร์ใน Claude Code
-3. เปิด `PROMPTS.md` ทำตามทีละบท
-4. ดูผลงาน: ดับเบิลคลิก `index.html` (ไม่ต้องติดตั้งอะไร ไม่ต้อง build)
+2. สร้างโฟลเดอร์ว่าง เช่น `Documents/workshop`
+3. เปิด Claude Desktop → แท็บ **Code** → ตัวเลือกแรกใต้ช่องพิมพ์เลือก **Local** → **Open folder…** เลือกโฟลเดอร์ `workshop`
+4. พิมพ์ `clone https://github.com/ชื่อบัญชี/ชื่อrepo มาไว้ในโฟลเดอร์นี้`
+5. เริ่ม session ใหม่ แล้ว **Open folder…** เลือกโฟลเดอร์ repo ที่ clone มา
+6. เปิด `PROMPTS.md` ทำตามทีละบท ดูผลงานโดยคลิก `index.html` ในแชท (เปิดในช่อง Browser)
+
+ใช้ Terminal แทนได้: `git clone …` → `cd ชื่อrepo` → `claude`
 
 ## Branch
 | Branch | สถานะ |
