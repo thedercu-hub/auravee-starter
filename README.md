@@ -27,7 +27,7 @@ AURAVÉE เป็นแบรนด์สมมติ ชื่อ สินค
 - บัญชี Pinterest (ใช้ค้นหาแบบ)
 
 ## เริ่มต้นใน Claude Desktop
-1. กด **Use this template** → **Create a new repository**
+1. กด **Use this template** → **Create a new repository** (ไม่ต้องติ๊ก Include all branches)
 2. สร้างโฟลเดอร์ว่าง เช่น `Documents/workshop`
 3. เปิด Claude Desktop → แท็บ **Code** → ตัวเลือกแรกใต้ช่องพิมพ์เลือก **Local** → **Open folder…** เลือกโฟลเดอร์ `workshop`
 4. พิมพ์ `clone https://github.com/ชื่อบัญชี/ชื่อrepo มาไว้ในโฟลเดอร์นี้`
@@ -37,7 +37,7 @@ AURAVÉE เป็นแบรนด์สมมติ ชื่อ สินค
 ใช้ Terminal แทนได้: `git clone …` → `cd ชื่อrepo` → `claude`
 
 ## ตัวอย่างผลงาน
-branch `example` คือเว็บ 5 หน้าที่สร้างจากข้อมูลชุดนี้ ใช้ดูเป็นแรงบันดาลใจได้
+[auravee-example](https://github.com/thedercu-hub/auravee-example) คือเว็บ 5 หน้าที่สร้างจากข้อมูลชุดนี้ ใช้ดูเป็นแรงบันดาลใจได้
 
 ## ขึ้นเว็บจริง
 เว็บที่ทำเป็น HTML/CSS/JS ล้วน ขึ้นได้ทันทีโดยไม่ต้อง build
