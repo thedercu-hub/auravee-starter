@@ -37,7 +37,7 @@ AURAVÉE เป็นแบรนด์สมมติ ชื่อ สินค
 ใช้ Terminal แทนได้: `git clone …` → `cd ชื่อrepo` → `claude`
 
 ## ตัวอย่างผลงาน
-[auravee-example](https://github.com/thedercu-hub/auravee-example) คือเว็บ 5 หน้าที่สร้างจากข้อมูลชุดนี้ ใช้ดูเป็นแรงบันดาลใจได้
+[auravee-example](https://github.com/thedercu-hub/auravee-example) คือเว็บ 5 หน้าที่สร้างจากข้อมูลชุดนี้ ใช้ดูเป็นแรงบันดาลใจได้ เปิดดูเว็บจริงได้ที่ https://auravee-example.vercel.app/
 
 ## ขึ้นเว็บจริง
 เว็บที่ทำเป็น HTML/CSS/JS ล้วน ขึ้นได้ทันทีโดยไม่ต้อง build
